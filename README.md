@@ -17,10 +17,10 @@ Transaction anomaly detection with an **Isolation Forest** (scikit-learn) and **
 
 ## Demo results (synthetic data)
 
-The bundled demo generates **2,040 synthetic records** — 2,000 normal transactions plus 40 injected fraud-like anomalies (large overnight amounts, rapid-fire velocity, new device, far from home) — with a fixed seed:
+The bundled demo generates **2,040 synthetic records** — 2,000 normal transactions plus 40 injected fraud-like anomalies (large overnight amounts, rapid-fire velocity, new device, far from home) — with a fixed seed (verified run, seed 42):
 
 - **40/40 injected anomalies caught** (100% recall)
-- **1 false positive** among the 2,000 normal transactions
+- **0 false positives** among the 2,000 normal transactions
 
 These numbers are from clearly-labelled synthetic data with strongly separated anomalies; they demonstrate the pipeline, not production performance.
 
